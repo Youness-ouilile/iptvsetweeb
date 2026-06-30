@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>StreamVerse — Premium IPTV | 42,000+ Channels & 140,000+ Movies in 4K</title>
+<meta name="description" content="StreamVerse Premium IPTV: 42,000+ live channels, 140,000+ movies & shows, crystal-clear 4K streaming on every device. 99.9% uptime, instant activation, 24/7 support." />
+<style>
+  :root{
+    --purple-900:#1c0a33;
+    --purple-800:#2b0a4a;
+    --purple-700:#3c1268;
+    --purple-600:#5b1ca0;
+    --purple-500:#7c2bd6;
+    --purple-400:#9d4edd;
+    --purple-300:#c77dff;
+    --accent:#00e0c6;
+    --ink:#0c0710;
+    --paper:#ffffff;
+    --muted:#6b6478;
+    --soft:#f4f1f8;
+    --green:#25d366;
+    --radius:18px;
+    --shadow:0 20px 50px -20px rgba(60,18,104,.45);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);background:var(--paper);line-height:1.6;overflow-x:hidden;
+  }
+  a{text-decoration:none;color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+  section{position:relative}
+  h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.05}
+  .eyebrow{
+    display:inline-block;text-transform:uppercase;letter-spacing:.18em;
+    font-size:1.2rem;font-weight:700;color:var(--purple-300);
+    background:rgba(157,78,221,.12);padding:7px 14px;border-radius:999px;margin-bottom:18px;
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:.98rem;
+    padding:15px 30px;border-radius:999px;cursor:pointer;border:none;
+    transition:transform .25s ease,box-shadow .25s ease,background .25s;
+    white-space:nowrap;
+  }
+  .btn:hover{transform:translateY(-3px)}
+  .btn-primary{background:#fff;color:var(--purple-700);box-shadow:0 14px 34px -12px rgba(0,0,0,.5)}
+  .btn-primary:hover{box-shadow:0 20px 44px -12px rgba(0,0,0,.65)}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-grad{background:linear-gradient(120deg,var(--purple-500),var(--purple-300));color:#fff;box-shadow:0 14px 34px -12px rgba(124,43,214,.7)}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(6px)}
+
+  /* ===== NAV ===== */
+  header.nav{
+    position:fixed;top:0;left:0;right:0;z-index:60;transition:.3s;
+    background:rgba(28,10,51,.55);backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  header.nav.scrolled{background:rgba(20,7,38,.92);box-shadow:0 10px 30px -16px #000}
+  .navbar{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;color:#fff}
+  .logo .dot{
+    width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--purple-400),var(--accent));font-size:1.1rem;
+  }
+  .logo span b{color:var(--purple-300)}
+  .nav-links{display:flex;gap:30px;align-items:center}
+  .nav-links a{color:rgba(255,255,255,.82);font-weight:500;font-size:.95rem;transition:.2s}
+  .nav-links a:hover{color:#fff}
+  .nav-cta{padding:11px 22px;font-size:.9rem}
+  .burger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:8px}
+  .burger span{width:26px;height:2.5px;background:#fff;border-radius:2px;transition:.3s}
+
+  /* ===== HERO ===== */
+/* ===== HERO SECTION ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  padding: 130px 0 90px;
+  position: relative;
+  overflow: hidden;
+
+  /* تم استخدام اسم الصورة الموحد هنا */
+  background: url('photo-1489944440615-453fc2b6a9a9 (1).avif');
+
+  /* الخواص الضرورية لجعل الصورة تغطي المساحة بالكامل وتثبت في مكانها */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* تثبيت الخلفية لتبدو متصلة مع القسم التالي */
+}
+
+/* تأثيرات الدوائر المضيئة والنصوص لقسم الـ Hero كما هي دون تغيير */
+.hero::before, .hero::after {
+  content: ""; position: absolute; border-radius: 50%; filter: blur(70px); opacity: .55; z-index: 0;
+}
+.hero::before { width: 520px; height: 520px; background: var(--purple-300); top: -120px; left: -120px; animation: float 9s ease-in-out infinite }
+.hero::after { width: 480px; height: 480px; background: var(--accent); bottom: -160px; right: -120px; opacity: .28; animation: float 11s ease-in-out infinite reverse }
+@keyframes float { 0%, 100% { transform: translate(0,0) } 50% { transform: translate(30px,-30px) } }
+.hero .wrap { position: relative; z-index: 2;font-size: 2rem; }
+.hero h1 {
+  font-size: clamp(2.6rem,7vw,5.4rem); text-transform: uppercase; margin: 6px auto 22px; max-width: 14ch;
+  background: linear-gradient(180deg,#fff 30%,#dcb8ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
+  text-shadow: 0 14px 50px rgba(0,0,0,.25);
+}
+.hero p.lead { font-size: clamp(1rem,2vw,1.18rem); color: rgba(255,255,255,.85); max-width: 62ch; margin: 0 auto 36px }
+.hero-cta { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap }
+.hero-badges { display: flex; gap: 26px; justify-content: center; flex-wrap: wrap; margin-top: 42px; color: rgba(255,255,255,.7); font-size: 1.1rem }
+.hero-badges span { display: flex; align-items: center; gap: 8px }
+.hero-badges .ck { color: var(--accent) }
+
+
+/* ===== STATS SECTION ===== */
+.stats {
+  /* تم توحيد اسم الصورة ومطابقتها تماماً مع قسم الـ Hero */
+  background: url('photo-1489944440615-453fc2b6a9a9 (1).avif');
+
+  /* تكرار نفس خواص الأبعاد والتثبيت لضمان استمرار المشهد دون انقطاع */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* ضروري لربط المشهدين معاً */
+
+  /* إضافة padding مريح ليتناسب مع إزاحة الـ grid للأعلى */
+  padding: 10px 0 100px;
+}
+
+/* تنسيقات شبكة الإحصائيات الخاصة بك كما هي */
+.stats-grid {
+  display: grid; grid-template-columns: repeat(4,1fr); gap: 18px;
+  background: linear-gradient(120deg,rgba(124,43,214,.25),rgba(0,224,198,.12));
+  border: 1px solid rgba(255,255,255,.12); border-radius: 24px; padding: 38px 26px;
+  transform: translateY(-50%); /* يرفع الـ grid ليتقاطع جزئياً مع قسم الـ Hero */
+  box-shadow: var(--shadow); backdrop-filter: blur(8px);
+}
+.stat { text-align: center }
+.stat .num { font-size: clamp(1.8rem,3.4vw,2.7rem); font-weight: 800; background: linear-gradient(120deg,#fff,var(--purple-300)); -webkit-background-clip: text; background-clip: text; color: transparent }
+.stat .lab { font-size: .85rem; color: rgba(255,255,255,.7); text-transform: uppercase; letter-spacing: .08em; margin-top: 4px }
+
+
+  /* ===== SECTION HEADINGS ===== */
+  .sec{padding:84px 0}
+  .sec-head{text-align:center;max-width:720px;margin:0 auto 54px}
+  .sec-head h2{font-size:clamp(2rem,4.6vw,3.2rem);margin-bottom:16px}
+  .sec-head p{color:var(--muted);font-size:1.05rem}
+  .grad-text{background:linear-gradient(120deg,var(--purple-500),var(--purple-300));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+  /* ===== FEATURES ===== */
+  .features{background:linear-gradient(180deg,#fff,var(--soft))}
+  .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .feat{
+    background:linear-gradient(160deg,var(--purple-600),var(--purple-800));color:#fff;border-radius:var(--radius);
+    padding:34px 28px;text-align:center;position:relative;overflow:hidden;
+    border:1px solid rgba(255,255,255,.08);transition:.35s;box-shadow:var(--shadow);
+  }
+  .feat:hover{transform:translateY(-8px)}
+  .feat::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 50% -10%,rgba(0,224,198,.25),transparent 60%);opacity:0;transition:.35s}
+  .feat:hover::after{opacity:1}
+  .feat .ic{
+    width:62px;height:62px;border-radius:16px;display:grid;place-items:center;margin:0 auto 18px;
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);font-size:1.7rem;
+  }
+  .feat h3{font-size:1.2rem;margin-bottom:10px}
+  .feat p{color:rgba(255,255,255,.78);font-size:.93rem}
+
+  /* ===== MOVIES ===== */
+  .movies{background:var(--ink);color:#fff;overflow:hidden}
+  .marquee{display:flex;gap:20px;width:max-content;animation:scrollx 48s linear infinite}
+  .marquee:hover{animation-play-state:paused}
+  @keyframes scrollx{to{transform:translateX(-50%)}}
+  .poster{
+    width:230px;flex:0 0 auto;border-radius:16px;overflow:hidden;position:relative;
+    aspect-ratio:2/3;box-shadow:0 18px 40px -18px #000;border:1px solid rgba(255,255,255,.08);
+    background:#120a1d;cursor:pointer;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s;will-change:transform;
+  }
+  .poster img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s}
+  .poster:hover{transform:translateY(-12px) scale(1.04);box-shadow:0 30px 60px -20px rgba(124,43,214,.6),0 0 0 1px rgba(199,125,255,.4)}
+  .poster:hover img{transform:scale(1.12);filter:saturate(1.2) brightness(1.05)}
+  .poster .shine{position:absolute;top:0;left:-80%;width:60%;height:100%;z-index:4;pointer-events:none;background:linear-gradient(110deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-18deg);transition:left .7s ease}
+  .poster:hover .shine{left:130%}
+  .poster .play{position:absolute;top:50%;left:50%;z-index:5;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;font-size:1.3rem;color:#fff;background:rgba(124,43,214,.85);border:2px solid rgba(255,255,255,.8);transform:translate(-50%,-50%) scale(.4);opacity:0;transition:.45s cubic-bezier(.2,.9,.3,1.4);box-shadow:0 8px 24px rgba(0,0,0,.5);backdrop-filter:blur(4px)}
+  .poster:hover .play{opacity:1;transform:translate(-50%,-50%) scale(1)}
+  .poster .pmeta{position:absolute;inset:auto 0 0 0;z-index:3;padding:40px 14px 14px;background:linear-gradient(transparent,rgba(8,4,14,.95));opacity:0;transform:translateY(10px);transition:.45s}
+  .poster:hover .pmeta{opacity:1;transform:none}
+  .poster .pmeta b{font-size:.98rem;display:block;line-height:1.2}
+  .poster .pmeta small{color:var(--purple-300);font-size:.78rem}
+  .fade-l,.fade-r{position:absolute;top:0;bottom:0;width:90px;z-index:3;pointer-events:none}
+  .fade-l{left:0;background:linear-gradient(90deg,var(--ink),transparent)}
+  .fade-r{right:0;background:linear-gradient(-90deg,var(--ink),transparent)}
+
+  /* ===== PRICING ===== */
+  .pricing{background:linear-gradient(180deg,var(--soft),#fff)}
+  .toggle{display:flex;justify-content:center;align-items:center;gap:14px;margin-bottom:40px;font-weight:600;color:var(--muted)}
+  .switch{width:58px;height:30px;background:var(--purple-300);border-radius:999px;position:relative;cursor:pointer;transition:.3s}
+  .switch.on{background:var(--purple-600)}
+  .switch i{position:absolute;top:3px;left:3px;width:24px;height:24px;background:#fff;border-radius:50%;transition:.3s}
+  .switch.on i{left:31px}
+  .save{background:rgba(0,224,198,.18);color:#0a8a7a;font-size:.74rem;font-weight:700;padding:4px 10px;border-radius:999px}
+  .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+  .plan{
+    background:#fff;border:1.5px solid #ece6f5;border-radius:22px;padding:34px 28px;display:flex;flex-direction:column;
+    transition:.3s;position:relative;box-shadow:0 14px 40px -28px rgba(60,18,104,.5);
+  }
+  .plan:hover{transform:translateY(-6px);border-color:var(--purple-300)}
+  .plan.pop{background:linear-gradient(165deg,var(--purple-700),var(--purple-900));color:#fff;border:none;transform:scale(1.03)}
+  .plan.pop:hover{transform:scale(1.03) translateY(-6px)}
+  .plan .pin{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--accent);color:#04231f;font-weight:800;font-size:.72rem;padding:6px 16px;border-radius:999px;letter-spacing:.04em}
+  .plan h3{font-size:1.25rem;margin-bottom:6px}
+  .plan .sub{font-size:.88rem;color:var(--muted);margin-bottom:20px}
+  .plan.pop .sub{color:rgba(255,255,255,.7)}
+  .plan .cost{display:flex;align-items:baseline;gap:4px;margin-bottom:22px}
+  .plan .cost .amt{font-size:2.7rem;font-weight:800}
+  .plan .cost .per{color:var(--muted);font-size:.9rem}
+  .plan.pop .cost .per{color:rgba(255,255,255,.7)}
+  .plan ul{list-style:none;margin:0 0 26px;display:flex;flex-direction:column;gap:12px;font-size:.93rem}
+  .plan li{display:flex;gap:10px;align-items:flex-start}
+  .plan li .ck{color:var(--accent);font-weight:800;flex:0 0 auto}
+  .plan .btn{width:100%;justify-content:center;margin-top:auto}
+  .plan:not(.pop) .btn{background:var(--soft);color:var(--purple-700)}
+  .plan:not(.pop) .btn:hover{background:var(--purple-600);color:#fff}
+
+  /* ===== TESTIMONIALS ===== */
+  .testi{background:linear-gradient(180deg,#fff,var(--soft))}
+  .phones{display:flex;gap:22px;overflow-x:auto;padding:10px 4px 26px;scroll-snap-type:x mandatory}
+  .phones::-webkit-scrollbar{height:8px}
+  .phones::-webkit-scrollbar-thumb{background:var(--purple-300);border-radius:8px}
+  .phone{
+    flex:0 0 280px;scroll-snap-align:center;background:#0d0d0d;border-radius:30px;padding:10px;
+    box-shadow:0 24px 50px -22px rgba(0,0,0,.5);border:1px solid #222;
+  }
+  .phone .screen{background:#e6ddd3;border-radius:22px;overflow:hidden;height:430px;display:flex;flex-direction:column;
+    background-image:radial-gradient(rgba(0,0,0,.04) 1px,transparent 1px);background-size:14px 14px}
+  .ph-top{background:#075e54;color:#fff;display:flex;align-items:center;gap:10px;padding:12px 14px}
+  .ph-top .av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--purple-400),var(--accent));display:grid;place-items:center;font-weight:800;font-size:.85rem;color:#fff}
+  .ph-top b{font-size:.92rem;display:block;line-height:1.1}
+  .ph-top small{font-size:.72rem;opacity:.8}
+  .ph-body{padding:14px;display:flex;flex-direction:column;gap:9px;overflow:hidden;flex:1}
+  .bub{max-width:82%;padding:9px 12px;border-radius:12px;font-size:.82rem;position:relative;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+  .bub.in{background:#fff;align-self:flex-start;border-top-left-radius:3px}
+  .bub.out{background:#dcf8c6;align-self:flex-end;border-top-right-radius:3px}
+  .bub .t{display:block;text-align:right;font-size:.62rem;color:#7d8a7d;margin-top:3px}
+  .stars{color:#ffb300;font-size:.8rem;letter-spacing:1px}
+
+  /* ===== FAQ ===== */
+  .faq{background:var(--soft)}
+  .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:980px;margin:0 auto}
+  .qa{background:linear-gradient(160deg,var(--purple-600),var(--purple-700));color:#fff;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.08);transition:.3s}
+  .qa.open{box-shadow:var(--shadow)}
+  .qa button{width:100%;text-align:left;background:none;border:none;color:#fff;font-weight:600;font-size:.98rem;padding:18px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  .qa .ar{transition:.3s;flex:0 0 auto}
+  .qa.open .ar{transform:rotate(180deg)}
+  .qa .ans{max-height:0;overflow:hidden;transition:max-height .35s ease;color:rgba(255,255,255,.85);font-size:.9rem}
+  .qa .ans p{padding:0 20px 18px}
+
+  /* ===== CTA ===== */
+  .cta-final{background:radial-gradient(120% 120% at 50% 0,var(--purple-600),var(--purple-900));color:#fff;text-align:center;padding:90px 0;overflow:hidden;position:relative}
+  .cta-final::before{content:"";position:absolute;width:400px;height:400px;background:var(--accent);filter:blur(90px);opacity:.18;top:-120px;right:-60px;border-radius:50%}
+  .cta-final h2{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:18px;position:relative}
+  .cta-final p{color:rgba(255,255,255,.82);max-width:54ch;margin:0 auto 32px;position:relative}
+
+  /* ===== FOOTER ===== */
+  footer{background:#070309;color:#fff;padding:60px 0 30px}
+  .foot-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .foot-top h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:var(--purple-300);margin-bottom:16px}
+  .foot-top a{display:block;color:rgba(255,255,255,.65);font-size:.92rem;margin-bottom:10px;transition:.2s}
+  .foot-top a:hover{color:#fff;padding-left:4px}
+  .foot-top p{color:rgba(255,255,255,.6);font-size:.92rem;max-width:34ch;margin-top:14px}
+  .foot-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;padding-top:24px;color:rgba(255,255,255,.5);font-size:.85rem}
+  .pay{display:flex;gap:10px}
+  .pay span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);padding:5px 11px;border-radius:7px;font-size:.74rem;font-weight:600}
+
+  /* ===== WHATSAPP FLOAT ===== */
+  .wa{position:fixed;bottom:24px;left:24px;z-index:80;width:58px;height:58px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.6);animation:pulse 2.4s infinite;color:#fff}
+  .wa:hover{transform:scale(1.08)}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+  /* ===== REVEAL ANIM ===== */
+  .reveal{opacity:0;transform:translateY(28px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.show{opacity:1;transform:none}
+
+  /* ===== RESPONSIVE ===== */
+  @media(max-width:920px){
+    .nav-links{display:none}
+    .burger{display:flex}
+    .nav-links.show{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:rgba(20,7,38,.98);padding:20px 22px;gap:18px;border-bottom:1px solid rgba(255,255,255,.1)}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:24px;transform:translateY(-40px)}
+    .feat-grid{grid-template-columns:1fr 1fr}
+    .price-grid{grid-template-columns:1fr;max-width:440px;margin:0 auto}
+    .plan.pop{transform:none}.plan.pop:hover{transform:translateY(-6px)}
+    .faq-grid{grid-template-columns:1fr}
+    .foot-top{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:560px){
+    .stats-grid{grid-template-columns:1fr 1fr}
+    .feat-grid{grid-template-columns:1fr}
+    .foot-top{grid-template-columns:1fr}
+    .btn{width:100%;justify-content:center}
+    .hero-cta{flex-direction:column}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="wrap navbar">
+    <a href="#" class="logo"><span class="dot">▶</span><span>Stream<b>Verse</b></span></a>
+    <nav class="nav-links" id="navlinks">
+      <a href="#features">Features</a>
+      <a href="#movies">Library</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#pricing" class="btn btn-grad nav-cta">Free Trial</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">⚡ #1 Rated Premium IPTV Service</span>
+    <h1>Start Your Ultimate TV Experience Today!</h1>
+    <p class="lead">Join thousands of satisfied customers enjoying <b>42,000+ live channels</b>, <b>140,000+ movies &amp; shows</b>, and crystal-clear <b>4K streaming</b> on all your devices. Don't miss the future of entertainment.</p>
+    <div class="hero-cta">
+      <a href="#pricing" class="btn btn-primary">Get Started Now →</a>
+      <a href="#pricing" class="btn btn-dark">Start Free Trial</a>
+    </div>
+    <div class="hero-badges">
+      <span><b class="ck">✓</b> No contract</span>
+      <span><b class="ck">✓</b> Instant activation</span>
+      <span><b class="ck">✓</b> Anti-buffer 4K</span>
+      <span><b class="ck">✓</b> Cancel anytime</span>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stats-grid reveal">
+      <div class="stat"><div class="num" data-count="42000" data-suffix="+">0</div><div class="lab">Live Channels</div></div>
+      <div class="stat"><div class="num" data-count="140000" data-suffix="+">0</div><div class="lab">Movies &amp; Shows</div></div>
+      <div class="stat"><div class="num" data-count="99" data-suffix=".9%">0</div><div class="lab">Uptime Guarantee</div></div>
+      <div class="stat"><div class="num" data-count="65000" data-suffix="+">0</div><div class="lab">Happy Subscribers</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="sec features" id="features">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Why StreamVerse</span>
+      <h2>Why Choose Our <span class="grad-text">IPTV Service</span></h2>
+      <p>Watch live TV, series, and movies at home or on the go on all your devices — without interruptions, in real-time picture quality with zero delays.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat reveal"><div class="ic">📱</div><h3>Multi-Device Streaming</h3><p>Stream seamlessly on smartphones, tablets, computers, and smart TVs. Enjoy uninterrupted entertainment wherever you are.</p></div>
+      <div class="feat reveal"><div class="ic">⚡</div><h3>Instant Activation</h3><p>Your subscription activates immediately after payment. No waiting periods, no technical delays — start watching right away.</p></div>
+      <div class="feat reveal"><div class="ic">🛟</div><h3>24/7 Support</h3><p>Our technical support team is available around the clock to resolve any issue or answer your questions quickly and professionally.</p></div>
+      <div class="feat reveal"><div class="ic">📈</div><h3>99.9% Uptime</h3><p>Industry-leading reliability with 99.9% uptime, ensuring constant access to your IPTV entertainment without interruptions.</p></div>
+      <div class="feat reveal"><div class="ic">🛡️</div><h3>Privacy &amp; Protection</h3><p>We value your privacy. Your personal data and viewing preferences are protected with advanced security protocols.</p></div>
+      <div class="feat reveal"><div class="ic">📺</div><h3>Real-Time TV Guide (EPG)</h3><p>A comprehensive Electronic Program Guide displays current and upcoming shows, helping you plan your viewing schedule effortlessly.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- MOVIES -->
+<section class="sec movies" id="movies">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Endless Library</span>
+      <h2 style="color:#fff">Watch the Biggest <span class="grad-text">Live &amp; Matches </span></h2>
+      <p style="color:rgba(255,255,255,.7)">Champions League, top-tier derbies, and international tournaments streaming live — all in stunning 4K HDR.</p>
+    </div>
+  </div>
+  <div style="position:relative">
+    <div class="fade-l"></div><div class="fade-r"></div>
+    <div class="marquee" id="marquee"></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="sec pricing" id="pricing">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Simple Pricing</span>
+      <h2>Pick Your <span class="grad-text">Perfect Plan</span></h2>
+      <p>Transparent pricing, no hidden fees. Every plan includes the full library, 4K streaming, and our 7-day money-back guarantee.</p>
+    </div>
+    <div class="price-grid">
+      <div class="plan reveal">
+        <h3>Starter</h3>
+        <p class="sub">Great for a single screen</p>
+        <div class="cost"><span class="amt">$9</span><span class="per">/month</span></div>
+        <ul>
+          <li><span class="ck">✓</span> 42,000+ live channels</li>
+          <li><span class="ck">✓</span> 140,000+ movies &amp; shows</li>
+          <li><span class="ck">✓</span> Full HD &amp; 4K streaming</li>
+          <li><span class="ck">✓</span> 1 device at a time</li>
+          <li><span class="ck">✓</span> 24/7 support</li>
+        </ul>
+        <a href="#" class="btn">Choose Starter</a>
+      </div>
+      <div class="plan pop reveal">
+        <span class="pin">★ Most Popular</span>
+        <h3>Premium</h3>
+        <p class="sub">Best for families</p>
+        <div class="cost"><span class="amt">$15</span><span class="per">/year</span></div>
+        <ul>
+          <li><span class="ck">✓</span> Everything in Starter</li>
+          <li><span class="ck">✓</span> 3 devices at once</li>
+          <li><span class="ck">✓</span> Anti-buffer 4K HDR</li>
+          <li><span class="ck">✓</span> Full EPG &amp; catch-up TV</li>
+          <li><span class="ck">✓</span> Priority support</li>
+        </ul>
+        <a href="#" class="btn btn-grad">Start Free Trial</a>
+      </div>
+      <div class="plan reveal">
+        <h3>Ultimate</h3>
+        <p class="sub">For the whole household</p>
+        <div class="cost"><span class="amt">$25</span><span class="per">/6 months</span></div>
+        <ul>
+          <li><span class="ck">✓</span> Everything in Premium</li>
+          <li><span class="ck">✓</span> 5 devices at once</li>
+          <li><span class="ck">✓</span> 8K &amp; Dolby Atmos audio</li>
+          <li><span class="ck">✓</span> VPN-friendly servers</li>
+          <li><span class="ck">✓</span> Dedicated account manager</li>
+        </ul>
+        <a href="#" class="btn">Choose Ultimate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec testi" id="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Customer Reviews</span>
+      <h2>Loved By <span class="grad-text">Thousands</span></h2>
+      <p>See what our happy customers are saying about us on WhatsApp. ⭐ 4.9/5 average from 65,000+ subscribers.</p>
+    </div>
+    <div class="phones" id="phones"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Need Answers?</span>
+      <h2>Frequently Asked <span class="grad-text">Questions</span></h2>
+      <p>Everything you need to know before you start streaming.</p>
+    </div>
+    <div class="faq-grid" id="faqGrid"></div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta-final">
+  <div class="wrap reveal">
+    <h2>Ready to Cut the Cord?</h2>
+    <p>Start your ultimate TV experience today — 42,000+ channels and 140,000+ movies are one click away. Try it risk-free with our 7-day money-back guarantee.</p>
+    <div class="hero-cta">
+      <a href="#pricing" class="btn btn-primary">Get Started Now →</a>
+      <a href="https://wa.me/10000000000" class="btn btn-ghost">💬 Chat on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a href="#" class="logo" style="color:#fff"><span class="dot">▶</span><span>Stream<b>Verse</b></span></a>
+        <p>Premium IPTV streaming with 42,000+ channels and 140,000+ movies in crystal-clear 4K. Entertainment, reimagined.</p>
+      </div>
+      <div>
+        <h4>Product</h4>
+        <a href="#features">Features</a><a href="#movies">Library</a><a href="#pricing">Pricing</a><a href="#pricing">Free Trial</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#">Contact Us</a><a href="#">Blog</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="#">Refund Policy</a><a href="#">Terms of Service</a><a href="#">Privacy Policy</a><a href="#">Contact Us</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 StreamVerse Premium IPTV. All rights reserved.</span>
+      <div class="pay"><span>VISA</span><span>Mastercard</span><span>PayPal</span><span>Crypto</span></div>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP -->
+<a class="wa" href="https://wa.me/+32488145643" aria-label="WhatsApp" title="Chat with us on WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 32 32" fill="#fff"><path d="M16 .5C7.4.5.5 7.4.5 16c0 2.8.7 5.4 2 7.7L.5 31.5l8-2.1c2.2 1.2 4.8 1.9 7.5 1.9 8.6 0 15.5-6.9 15.5-15.5S24.6.5 16 .5zm0 28.3c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.8 1.3 1.3-4.6-.3-.5A12.7 12.7 0 0 1 3.3 16C3.3 9 9 3.3 16 3.3S28.7 9 28.7 16 23 28.8 16 28.8zm7-9.5c-.4-.2-2.3-1.1-2.6-1.3-.3-.1-.6-.2-.8.2-.2.4-.9 1.3-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.7-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.2-.4.3-.6.1-.2 0-.5 0-.7-.1-.2-.8-2-1.1-2.7-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.4-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.5 3.8 6 5.3.8.4 1.5.6 2 .7.8.3 1.6.2 2.2.1.7-.1 2.3-.9 2.6-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.2-.7-.4z"/></svg>
+</a>
+
+<script>
+  // Movie data (improved over original — adds ratings/tags)
+ const movies = [
+  { t:"Premier League", y:"Action • 2025", r:"7.4", tag:"NEW", img:"IPTV PHOTO/2accee3ed2f6c675d66001711dcbd1c4.jpg" },
+  { t:"LALIGA",       y:"Thriller • 2025", r:"8.1", tag:"4K",  img:"IPTV PHOTO/fbcaf8bdb0906fa9618e90aa2a5146cc.jpg" },
+  { t:"BUNDESLIGA",         y:"Spy • 2025",      r:"7.9", tag:"HD",  img:"IPTV PHOTO/fa6ccffacabcbcf005571ddfcedcfae1.jpg" },
+  { t:"La Ligue 1",    y:"Action • 2025",   r:"8.3", tag:"4K",  img:"IPTV PHOTO/8fc29ac458c5e006ceaec97d9316b5a1.jpg" },
+  { t:"MLS",               y:"Crime • 2025",    r:"7.6", tag:"NEW", img:"IPTV PHOTO/c22378555a8a2726212253b7c198dbd1.jpg" },
+  { t:"RSL",         y:"Sci-Fi • 2025",   r:"8.0", tag:"4K",  img:"IPTV PHOTO/d408794f1c47101c54d51181ce8eebae.jpg" },
+  { t:"Eredivisie",        y:"Drama • 2025",    r:"7.7", tag:"HD",  img:"IPTV PHOTO/db0e05128476e63c6d63ac497aa19845.jpg" },
+  { t:"Champions League",        y:"War • 2025",      r:"8.2", tag:"4K",  img:"IPTV PHOTO/52743fd4796d34ced70cf47e3dc4f300.jpg" },
+  { t:"FA CUP",        y:"War • 2025",      r:"8.2", tag:"4K",  img:"IPTV PHOTO/5f2de6bb2fc1476c0eddf91451660fb6.jpg" },
+  { t:"EUROPA LEAGUE",        y:"War • 2025",      r:"8.2", tag:"4K",  img:"IPTV PHOTO/7f09cb161fe36a1fc0bdddbbabdbf759.jpg" },
+  { t:"CONFERENCE LEAGUE",        y:"War • 2025",      r:"8.2", tag:"4K",  img:"IPTV PHOTO/38599d98c2134d5e845ae8e49573e9d4.jpg" },
+  { t:"SUDAMERICANA",        y:"War • 2025",      r:"8.2", tag:"4K",  img:"IPTV PHOTO/c26d9d6e4c64580eb24a585336c9b8ad.jpg" },
+  { t:"LALIGA",        y:"War • 2025",      r:"8.2", tag:"4K",  img:"IPTV PHOTO/2bd58f55a9aaa70b4acfb5bb52c43a74.jpg" },
+
+];
+  const poster = m => `<div class="poster">
+    <img src="${m.img}" alt="${m.t} poster" loading="lazy"/>
+    <span class="shine"></span>
+    <span class="play">▶</span>
+    <div class="pmeta"><b>${m.t}</b><small>${m.y} · ★ ${m.r}</small></div>
+  </div>`;
+  document.getElementById('marquee').innerHTML = [...movies, ...movies].map(poster).join('');
+
+  // Testimonials
+  const reviews = [
+    {n:"John Doe",s:"online",ch:[["in","Hi John! How is the service working for you?","10:40 AM"],["out","Best IPTV I've ever used! No buffering at all during the match yesterday. 🔥","10:42 AM"],["out","Will definitely recommend to my friends.","10:42 AM"]]},
+    {n:"Sarah Smith",s:"online",ch:[["in","Hello Sarah, is everything set up correctly?","09:10 AM"],["out","Yes! Thank you for the quick setup. The movie library is huge. My kids love it. ❤️","09:15 AM"]]},
+    {n:"Mike Johnson",s:"last seen today",ch:[["out","Your subscription has been renewed Mike.","14:19 PM"],["in","Renewed for another year. The 4K quality is legit. Keep up the good work!","14:29 PM"]]},
+    {n:"David Brown",s:"online",ch:[["in","Support team is amazing. Helped me set up on my Smart TV in minutes. Thanks!","11:30 AM"],["out","You're welcome David! Enjoy your streaming. 🎉","11:31 AM"]]},
+    {n:"Emma Wilson",s:"online",ch:[["out","Finally a service that's actually organized and fast!","16:45 PM"],["in","So glad you're enjoying it, Emma! ⭐⭐⭐⭐⭐","16:46 PM"]]}
+  ];
+  const initials = n => n.split(' ').map(w=>w[0]).join('');
+  const phone = r => `<div class="phone"><div class="screen">
+    <div class="ph-top"><span style="cursor:pointer">←</span><div class="av">${initials(r.n)}</div><div><b>${r.n}</b><small>${r.s}</small></div></div>
+    <div class="ph-body">${r.ch.map(b=>`<div class="bub ${b[0]}">${b[1]}<span class="t">${b[2]} ${b[0]==='out'?'✓✓':''}</span></div>`).join('')}
+    <div class="stars" style="align-self:center;margin-top:6px">★★★★★</div></div></div></div>`;
+  document.getElementById('phones').innerHTML = reviews.map(phone).join('');
+
+  // FAQ
+  const faqs = [
+    ["What devices can I use with your IPTV service?","Smartphones, tablets, computers, Android & Apple TV, Firestick, MAG boxes, and virtually any smart TV. If it connects to the internet, it streams."],
+    ["How do I activate my subscription?","Activation is instant. The moment your payment is confirmed, your login details are emailed to you and you can start watching immediately."],
+    ["Do you offer a free trial?","Yes! We offer a no-commitment free trial so you can test the channels, library, and streaming quality before you subscribe."],
+    ["What is your uptime guarantee?","We maintain a 99.9% uptime backed by load-balanced servers, so your stream stays live even during peak events."],
+    ["What is the quality of streaming?","We stream in Full HD, 4K, and even 8K on Ultimate — with anti-buffer technology and Dolby audio for a true cinema feel."],
+    ["Do you have customer support?","Absolutely. Our team is available 24/7 via WhatsApp and email to help with setup or any questions, usually replying within minutes."],
+    ["How many channels do you offer?","Over 42,000 live channels plus 140,000+ movies and shows, with new content added daily from around the world."],
+    ["Is there a refund policy?","Yes — every plan includes a 7-day money-back guarantee. If you're not satisfied, we'll refund you, no questions asked."],
+    ["Can I use the service on multiple devices?","Yes. Depending on your plan you can stream on 1 to 5 devices simultaneously, each on its own screen."],
+    ["Is my personal data secure?","Your data is encrypted and never shared. We use advanced security protocols and offer VPN-friendly servers on Ultimate."]
+  ];
+  document.getElementById('faqGrid').innerHTML = faqs.map(f=>`
+    <div class="qa"><button>${f[0]}<span class="ar">▾</span></button><div class="ans"><p>${f[1]}</p></div></div>`).join('');
+  document.querySelectorAll('.qa button').forEach(b=>b.addEventListener('click',()=>{
+    const qa=b.parentElement, ans=qa.querySelector('.ans'), open=qa.classList.contains('open');
+    document.querySelectorAll('.qa').forEach(x=>{x.classList.remove('open');x.querySelector('.ans').style.maxHeight=null});
+    if(!open){qa.classList.add('open');ans.style.maxHeight=ans.scrollHeight+'px';}
+  }));
+
+  // Nav scroll + burger
+  const nav=document.getElementById('nav');
+  window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>30));
+  document.getElementById('burger').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('show'));
+  document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('show')));
+
+  // Reveal on scroll
+  const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}}),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // Animated counters
+  const fmt=n=>n>=1000?Math.floor(n).toLocaleString():Math.floor(n);
+  const cio=new IntersectionObserver((es)=>es.forEach(e=>{
+    if(!e.isIntersecting)return; cio.unobserve(e.target);
+    const el=e.target,end=+el.dataset.count,suf=el.dataset.suffix||'';let s=null;
+    const step=t=>{if(!s)s=t;const p=Math.min((t-s)/1400,1);el.textContent=fmt(p*end)+(p===1?suf:'');if(p<1)requestAnimationFrame(step);};
+    requestAnimationFrame(step);
+  }),{threshold:.5});
+  document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+</script>
+</body>
+</html>
