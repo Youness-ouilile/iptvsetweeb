@@ -585,19 +585,25 @@
 <script>
   // Movie data (improved over original — adds ratings/tags)
  const movies = [
-  { t:"Premier League", y:"Action • 2025", r:"7.4", tag:"NEW", img:"IPTV PHOTO/2accee3ed2f6c675d66001711dcbd1c4.jpg" },
-  { t:"LALIGA",       y:"Thriller • 2025", r:"8.1", tag:"4K",  img:"IPTV PHOTO/fbcaf8bdb0906fa9618e90aa2a5146cc.jpg" },
-  { t:"BUNDESLIGA",         y:"Spy • 2025",      r:"7.9", tag:"HD",  img:"IPTV PHOTO/fa6ccffacabcbcf005571ddfcedcfae1.jpg" },
-  { t:"La Ligue 1",    y:"Action • 2025",   r:"8.3", tag:"4K",  img:"IPTV PHOTO/8fc29ac458c5e006ceaec97d9316b5a1.jpg" },
-  { t:"MLS",               y:"Crime • 2025",    r:"7.6", tag:"NEW", img:"IPTV PHOTO/c22378555a8a2726212253b7c198dbd1.jpg" },
-  { t:"RSL",         y:"Sci-Fi • 2025",   r:"8.0", tag:"4K",  img:"IPTV PHOTO/d408794f1c47101c54d51181ce8eebae.jpg" },
-  { t:"Eredivisie",        y:"Drama • 2025",    r:"7.7", tag:"HD",  img:"IPTV PHOTO/db0e05128476e63c6d63ac497aa19845.jpg" },
-  { t:"Champions League",        y:"War • 2025",      r:"8.2", tag:"4K",  img:"IPTV PHOTO/52743fd4796d34ced70cf47e3dc4f300.jpg" },
-  { t:"FA CUP",        y:"War • 2025",      r:"8.2", tag:"4K",  img:"IPTV PHOTO/5f2de6bb2fc1476c0eddf91451660fb6.jpg" },
-  { t:"EUROPA LEAGUE",        y:"War • 2025",      r:"8.2", tag:"4K",  img:"IPTV PHOTO/7f09cb161fe36a1fc0bdddbbabdbf759.jpg" },
-  { t:"CONFERENCE LEAGUE",        y:"War • 2025",      r:"8.2", tag:"4K",  img:"IPTV PHOTO/38599d98c2134d5e845ae8e49573e9d4.jpg" },
-  { t:"SUDAMERICANA",        y:"War • 2025",      r:"8.2", tag:"4K",  img:"IPTV PHOTO/c26d9d6e4c64580eb24a585336c9b8ad.jpg" },
-  { t:"LALIGA",        y:"War • 2025",      r:"8.2", tag:"4K",  img:"IPTV PHOTO/2bd58f55a9aaa70b4acfb5bb52c43a74.jpg" },
+  { t:"Premier League", img:"IPTV PHOTO/2accee3ed2f6c675d66001711dcbd1c4.jpg" },
+  { t:"LALIGA",       img:"IPTV PHOTO/fbcaf8bdb0906fa9618e90aa2a5146cc.jpg" },
+
+  { t:"NBA",       img:"IPTV PHOTO/d944236e7b7abf2611ad06a163da40fb.jpg" },
+  { t:"UFC",       img:"IPTV PHOTO/fbbae321652f053755bb43dde2af8975 (1).jpg" },
+  { t:"F1",       img:"IPTV PHOTO/52d5598a7c1b5ee04954924c6be828b2.jpg" },
+  { t:"WTA",       img:"IPTV PHOTO/a7ec79c84ec88116183af1a5783e66c4.jpg" },
+
+  { t:"BUNDESLIGA",          img:"IPTV PHOTO/fa6ccffacabcbcf005571ddfcedcfae1.jpg" },
+  { t:"La Ligue 1",     img:"IPTV PHOTO/8fc29ac458c5e006ceaec97d9316b5a1.jpg" },
+  { t:"MLS",                img:"IPTV PHOTO/c22378555a8a2726212253b7c198dbd1.jpg" },
+  { t:"RSL",          img:"IPTV PHOTO/d408794f1c47101c54d51181ce8eebae.jpg" },
+  { t:"Eredivisie",          img:"IPTV PHOTO/db0e05128476e63c6d63ac497aa19845.jpg" },
+  { t:"Champions League",      img:"IPTV PHOTO/52743fd4796d34ced70cf47e3dc4f300.jpg" },
+  { t:"FA CUP",         img:"IPTV PHOTO/5f2de6bb2fc1476c0eddf91451660fb6.jpg" },
+  { t:"EUROPA LEAGUE",        img:"IPTV PHOTO/7f09cb161fe36a1fc0bdddbbabdbf759.jpg" },
+  { t:"CONFERENCE LEAGUE",         img:"IPTV PHOTO/38599d98c2134d5e845ae8e49573e9d4.jpg" },
+  { t:"SUDAMERICANA",          img:"IPTV PHOTO/c26d9d6e4c64580eb24a585336c9b8ad.jpg" },
+  { t:"LALIGA",          img:"IPTV PHOTO/2bd58f55a9aaa70b4acfb5bb52c43a74.jpg" },
 
 ];
 
@@ -605,8 +611,8 @@
   const poster = m => `<div class="poster">
     <img src="${m.img}" alt="${m.t} poster" loading="lazy"/>
     <span class="shine"></span>
-    <span class="play">▶</span>
-    <div class="pmeta"><b>${m.t}</b><small>${m.y} · ★ ${m.r}</small></div>
+    
+    <div class="pmeta"><b>${m.t}</b></div>
   </div>`;
   document.getElementById('marquee').innerHTML = [...movies, ...movies].map(poster).join('');
 
